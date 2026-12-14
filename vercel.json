@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://souq-albab.pages.dev/api/:path*"
+    },
+    {
+      "source": "/uploads/:path*",
+      "destination": "https://souq-albab.pages.dev/uploads/:path*"
+    }
+  ]
+}
